@@ -1,0 +1,13 @@
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Esconde a scrollbar (Firefox) */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+/* Esconde a scrollbar (IE/Edge antigo) */
+.no-scrollbar {
+  -ms-overflow-style: none;
+}
